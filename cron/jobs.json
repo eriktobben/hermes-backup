@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4141
+        "completed": 4142
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-11-30T05:03:07.337755+01:00",
-      "last_run_at": "2026-11-30T03:02:09.318715+01:00",
+      "next_run_at": "2026-11-30T06:04:08.757705+01:00",
+      "last_run_at": "2026-11-30T04:03:10.757755+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,12 +94,12 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-11-30T04:03:07.615543+01:00",
-        "by": "hetz-red-butterfly:1189:27ab739fc07e4182a2fac742a2e209c1"
+        "at": "2026-11-30T05:04:09.013844+01:00",
+        "by": "hetz-red-butterfly:1189:3c7070f9388e4ec2971499c699f268af"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T04:02:09.318715+01:00",
-        "dispatched_at": "2026-11-30T04:03:07.299529+01:00",
+        "scheduled_at": "2026-11-30T05:03:10.757755+01:00",
+        "dispatched_at": "2026-11-30T05:04:08.713496+01:00",
         "lateness_seconds": 58.0,
         "kind": "on_time"
       },
@@ -232,15 +232,15 @@
       "schedule_display": "0 5 * * *",
       "repeat": {
         "times": null,
-        "completed": 142
+        "completed": 143
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-09T11:45:38.111899+02:00",
-      "next_run_at": "2026-11-30T05:00:00+01:00",
-      "last_run_at": "2026-11-29T05:01:01.892079+01:00",
+      "next_run_at": "2026-12-01T05:00:00+01:00",
+      "last_run_at": "2026-11-30T05:00:39.121338+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstdout:\n❌ Ingen opencode serve-prosess funnet. Sjekker om Kimaki kan starte en...",
       "last_delivery_error": null,
@@ -255,12 +255,12 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T05:00:00+01:00",
-        "dispatched_at": "2026-11-29T05:00:31.431819+01:00",
-        "lateness_seconds": 31.4,
+        "scheduled_at": "2026-11-30T05:00:00+01:00",
+        "dispatched_at": "2026-11-30T05:00:08.607426+01:00",
+        "lateness_seconds": 8.6,
         "kind": "on_time"
       },
-      "failure_streak": 40
+      "failure_streak": 41
     },
     {
       "id": "878cb32b3906",
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-11-30T04:03:07.615741+01:00"
+  "updated_at": "2026-11-30T05:04:09.014096+01:00"
 }
