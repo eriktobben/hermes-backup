@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4259
+        "completed": 4260
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-05T05:01:28.334037+01:00",
-      "last_run_at": "2026-12-05T03:00:29.449987+01:00",
+      "next_run_at": "2026-12-05T06:02:29.681801+01:00",
+      "last_run_at": "2026-12-05T04:01:32.000431+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,13 +94,13 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-05T04:01:28.593416+01:00",
-        "by": "hetz-red-butterfly:1189:01e6c0fad36943579281a55892743625"
+        "at": "2026-12-05T05:02:29.922856+01:00",
+        "by": "hetz-red-butterfly:1189:100b71dc7c9646df82a7c9ec56758c41"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-05T04:00:29.449987+01:00",
-        "dispatched_at": "2026-12-05T04:01:28.291145+01:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-05T05:01:32.000431+01:00",
+        "dispatched_at": "2026-12-05T05:02:29.641428+01:00",
+        "lateness_seconds": 57.6,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -232,15 +232,15 @@
       "schedule_display": "0 5 * * *",
       "repeat": {
         "times": null,
-        "completed": 147
+        "completed": 148
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-09T11:45:38.111899+02:00",
-      "next_run_at": "2026-12-05T05:00:00+01:00",
-      "last_run_at": "2026-12-04T05:01:11.004878+01:00",
+      "next_run_at": "2026-12-06T05:00:00+01:00",
+      "last_run_at": "2026-12-05T05:00:52.035422+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstdout:\n❌ Ingen opencode serve-prosess funnet. Sjekker om Kimaki kan starte en...",
       "last_delivery_error": null,
@@ -255,12 +255,12 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T05:00:00+01:00",
-        "dispatched_at": "2026-12-04T05:00:49.582952+01:00",
-        "lateness_seconds": 49.6,
+        "scheduled_at": "2026-12-05T05:00:00+01:00",
+        "dispatched_at": "2026-12-05T05:00:29.581671+01:00",
+        "lateness_seconds": 29.6,
         "kind": "on_time"
       },
-      "failure_streak": 45
+      "failure_streak": 46
     },
     {
       "id": "878cb32b3906",
@@ -437,7 +437,7 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 64
+        "completed": 65
       },
       "enabled": true,
       "state": "scheduled",
@@ -445,12 +445,12 @@
       "paused_reason": null,
       "created_at": "2026-09-30T14:03:04.059217+02:00",
       "next_run_at": "2026-12-06T04:00:00+01:00",
-      "last_run_at": "2026-12-04T04:01:56.532283+01:00",
+      "last_run_at": "2026-12-05T04:01:37.617009+01:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-04 03:01: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
+      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-05 03:01: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 45,
+      "failure_streak": 46,
       "deliver": "origin",
       "origin": {
         "platform": "discord",
@@ -468,11 +468,8 @@
         "lateness_seconds": 28.3,
         "kind": "on_time"
       },
-      "fire_claim": {
-        "at": "2026-12-05T04:01:11.544677+01:00",
-        "by": "hetz-red-butterfly:1189:e4311f1c93984b43a2902d2173c313c5"
-      }
+      "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-05T04:01:28.593640+01:00"
+  "updated_at": "2026-12-05T05:02:29.923100+01:00"
 }
