@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4286
+        "completed": 4287
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-06T08:27:21.966380+01:00",
-      "last_run_at": "2026-12-06T06:26:24.341248+01:00",
+      "next_run_at": "2026-12-06T09:28:23.318295+01:00",
+      "last_run_at": "2026-12-06T07:27:25.702379+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,12 +94,12 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-06T07:27:22.228510+01:00",
-        "by": "hetz-red-butterfly:1189:c236dbef8afe4c3298b18e9ac86e8098"
+        "at": "2026-12-06T08:28:23.590563+01:00",
+        "by": "hetz-red-butterfly:1189:a2c04d22cbf44b3591c00de71ed5f1f8"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-06T07:26:24.341248+01:00",
-        "dispatched_at": "2026-12-06T07:27:21.928495+01:00",
+        "scheduled_at": "2026-12-06T08:27:25.702379+01:00",
+        "dispatched_at": "2026-12-06T08:28:23.278256+01:00",
         "lateness_seconds": 57.6,
         "kind": "on_time"
       },
@@ -178,15 +178,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 154
+        "completed": 155
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-04T16:16:30.715663+02:00",
-      "next_run_at": "2026-12-06T08:00:00+01:00",
-      "last_run_at": "2026-12-05T08:01:34.971361+01:00",
+      "next_run_at": "2026-12-07T08:00:00+01:00",
+      "last_run_at": "2026-12-06T08:01:15.850150+01:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 410: Model mimo-v2.5 has been deprecated.",
       "last_delivery_error": null,
@@ -205,12 +205,12 @@
       "workdir": "/home/erik/Projects/ai-daily-briefing",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-05T08:00:00+01:00",
-        "dispatched_at": "2026-12-05T08:00:33.540449+01:00",
-        "lateness_seconds": 33.5,
+        "scheduled_at": "2026-12-06T08:00:00+01:00",
+        "dispatched_at": "2026-12-06T08:00:22.681318+01:00",
+        "lateness_seconds": 22.7,
         "kind": "on_time"
       },
-      "failure_streak": 37
+      "failure_streak": 38
     },
     {
       "id": "8b03d0881387",
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-06T07:27:22.228705+01:00"
+  "updated_at": "2026-12-06T08:28:23.590762+01:00"
 }
