@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4329
+        "completed": 4330
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-08T04:10:32.350081+01:00",
-      "last_run_at": "2026-12-08T02:09:34.062443+01:00",
+      "next_run_at": "2026-12-08T05:11:34.318497+01:00",
+      "last_run_at": "2026-12-08T03:10:35.890732+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,13 +94,13 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-08T03:10:32.576173+01:00",
-        "by": "hetz-red-butterfly:1189:3c91283057a749ceb163acb0c4b8d2f1"
+        "at": "2026-12-08T04:11:34.589871+01:00",
+        "by": "hetz-red-butterfly:1189:d6333f5473bd40c29b3b460ee37faddc"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T03:09:34.062443+01:00",
-        "dispatched_at": "2026-12-08T03:10:32.094018+01:00",
-        "lateness_seconds": 58.0,
+        "scheduled_at": "2026-12-08T04:10:35.890732+01:00",
+        "dispatched_at": "2026-12-08T04:11:34.276066+01:00",
+        "lateness_seconds": 58.4,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -437,20 +437,20 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 67
+        "completed": 68
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T14:03:04.059217+02:00",
-      "next_run_at": "2026-12-08T04:00:00+01:00",
-      "last_run_at": "2026-12-07T04:02:01.270371+01:00",
+      "next_run_at": "2026-12-09T04:00:00+01:00",
+      "last_run_at": "2026-12-08T04:01:45.194870+01:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-07 03:01: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
+      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-08 03:01: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 48,
+      "failure_streak": 49,
       "deliver": "origin",
       "origin": {
         "platform": "discord",
@@ -463,13 +463,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-07T04:00:00+01:00",
-        "dispatched_at": "2026-12-07T04:00:56.006638+01:00",
-        "lateness_seconds": 56.0,
+        "scheduled_at": "2026-12-08T04:00:00+01:00",
+        "dispatched_at": "2026-12-08T04:00:33.994462+01:00",
+        "lateness_seconds": 34.0,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-08T03:10:32.576379+01:00"
+  "updated_at": "2026-12-08T04:11:34.590085+01:00"
 }
