@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4357
+        "completed": 4358
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-09T08:39:16.608842+01:00",
-      "last_run_at": "2026-12-09T06:38:17.004619+01:00",
+      "next_run_at": "2026-12-09T09:40:17.945072+01:00",
+      "last_run_at": "2026-12-09T07:39:20.327533+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,13 +94,13 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-09T07:39:16.877430+01:00",
-        "by": "hetz-red-butterfly:1189:1ee0521c1c1a4ab3b566d390a12d2ed6"
+        "at": "2026-12-09T08:40:18.197946+01:00",
+        "by": "hetz-red-butterfly:1189:faef796dfc524aa7bf5399e801065cf2"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T07:38:17.004619+01:00",
-        "dispatched_at": "2026-12-09T07:39:16.569117+01:00",
-        "lateness_seconds": 59.6,
+        "scheduled_at": "2026-12-09T08:39:20.327533+01:00",
+        "dispatched_at": "2026-12-09T08:40:17.905259+01:00",
+        "lateness_seconds": 57.6,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -178,15 +178,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 157
+        "completed": 158
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-04T16:16:30.715663+02:00",
-      "next_run_at": "2026-12-09T08:00:00+01:00",
-      "last_run_at": "2026-12-08T08:01:42.180081+01:00",
+      "next_run_at": "2026-12-10T08:00:00+01:00",
+      "last_run_at": "2026-12-09T08:00:28.244447+01:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 410: Model mimo-v2.5 has been deprecated.",
       "last_delivery_error": null,
@@ -205,12 +205,12 @@
       "workdir": "/home/erik/Projects/ai-daily-briefing",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-08T08:00:00+01:00",
-        "dispatched_at": "2026-12-08T08:00:40.162587+01:00",
-        "lateness_seconds": 40.2,
+        "scheduled_at": "2026-12-09T08:00:00+01:00",
+        "dispatched_at": "2026-12-09T08:00:17.044524+01:00",
+        "lateness_seconds": 17.0,
         "kind": "on_time"
       },
-      "failure_streak": 40
+      "failure_streak": 41
     },
     {
       "id": "8b03d0881387",
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-09T07:39:16.877636+01:00"
+  "updated_at": "2026-12-09T08:40:18.198155+01:00"
 }
