@@ -20,15 +20,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 157
+        "completed": 192
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T00:39:28.995231+00:00",
-      "next_run_at": "2026-11-05T09:00:00+01:00",
-      "last_run_at": "2026-11-04T09:00:39.062589+01:00",
+      "next_run_at": "2026-12-10T09:00:00+01:00",
+      "last_run_at": "2026-12-09T09:00:42.791641+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"/home/erik/.hermes/scripts/check-lyskorn.py\", line 5, in <module>\n    import whois\nModuleNotFoundError: No module named 'whois'",
       "last_delivery_error": null,
@@ -44,12 +44,12 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T09:00:00+01:00",
-        "dispatched_at": "2026-11-04T09:00:02.539776+01:00",
-        "lateness_seconds": 2.5,
+        "scheduled_at": "2026-12-09T09:00:00+01:00",
+        "dispatched_at": "2026-12-09T09:00:18.300601+01:00",
+        "lateness_seconds": 18.3,
         "kind": "on_time"
       },
-      "failure_streak": 56
+      "failure_streak": 91
     },
     {
       "id": "180cd90f598f",
@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3542
+        "completed": 4371
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-11-04T19:00:19.970268+01:00",
-      "last_run_at": "2026-11-04T18:00:19.970268+01:00",
+      "next_run_at": "2026-12-09T21:52:37.779983+01:00",
+      "last_run_at": "2026-12-09T20:52:37.779983+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -95,9 +95,9 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T17:59:18.902151+01:00",
-        "dispatched_at": "2026-11-04T18:00:16.099897+01:00",
-        "lateness_seconds": 57.2,
+        "scheduled_at": "2026-12-09T20:51:36.381383+01:00",
+        "dispatched_at": "2026-12-09T20:52:34.001241+01:00",
+        "lateness_seconds": 57.6,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -122,15 +122,15 @@
       "schedule_display": "15 2 * * *",
       "repeat": {
         "times": null,
-        "completed": 148
+        "completed": 183
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T12:06:21.663512+02:00",
-      "next_run_at": "2026-11-05T02:15:00+01:00",
-      "last_run_at": "2026-11-04T02:16:06.019981+01:00",
+      "next_run_at": "2026-12-10T02:15:00+01:00",
+      "last_run_at": "2026-12-09T02:16:05.816494+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -146,9 +146,9 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T02:15:00+01:00",
-        "dispatched_at": "2026-11-04T02:15:52.703338+01:00",
-        "lateness_seconds": 52.7,
+        "scheduled_at": "2026-12-09T02:15:00+01:00",
+        "dispatched_at": "2026-12-09T02:15:07.644138+01:00",
+        "lateness_seconds": 7.6,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -175,17 +175,17 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 123
+        "completed": 158
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-04T16:16:30.715663+02:00",
-      "next_run_at": "2026-11-05T08:00:00+01:00",
-      "last_run_at": "2026-11-04T08:00:25.283538+01:00",
+      "next_run_at": "2026-12-10T08:00:00+01:00",
+      "last_run_at": "2026-12-09T08:00:28.244447+01:00",
       "last_status": "error",
-      "last_error": "RuntimeError: HTTP 410: Model mimo-v2.5 has been deprecated. Use mimo-v2.6-flash instead.",
+      "last_error": "RuntimeError: HTTP 410: Model mimo-v2.5 has been deprecated.",
       "last_delivery_error": null,
       "deliver": "origin",
       "origin": {
@@ -202,12 +202,12 @@
       "workdir": "/home/erik/Projects/ai-daily-briefing",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T08:00:00+01:00",
-        "dispatched_at": "2026-11-04T08:00:01.197776+01:00",
-        "lateness_seconds": 1.2,
+        "scheduled_at": "2026-12-09T08:00:00+01:00",
+        "dispatched_at": "2026-12-09T08:00:17.044524+01:00",
+        "lateness_seconds": 17.0,
         "kind": "on_time"
       },
-      "failure_streak": 6
+      "failure_streak": 41
     },
     {
       "id": "8b03d0881387",
@@ -229,15 +229,15 @@
       "schedule_display": "0 5 * * *",
       "repeat": {
         "times": null,
-        "completed": 117
+        "completed": 152
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-09T11:45:38.111899+02:00",
-      "next_run_at": "2026-11-05T05:00:00+01:00",
-      "last_run_at": "2026-11-04T05:01:44.114621+01:00",
+      "next_run_at": "2026-12-10T05:00:00+01:00",
+      "last_run_at": "2026-12-09T05:00:44.836255+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstdout:\n❌ Ingen opencode serve-prosess funnet. Sjekker om Kimaki kan starte en...",
       "last_delivery_error": null,
@@ -252,12 +252,12 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T05:00:00+01:00",
-        "dispatched_at": "2026-11-04T05:00:56.569515+01:00",
-        "lateness_seconds": 56.6,
+        "scheduled_at": "2026-12-09T05:00:00+01:00",
+        "dispatched_at": "2026-12-09T05:00:11.331241+01:00",
+        "lateness_seconds": 11.3,
         "kind": "on_time"
       },
-      "failure_streak": 15
+      "failure_streak": 50
     },
     {
       "id": "878cb32b3906",
@@ -279,15 +279,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 84
+        "completed": 119
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-12T09:41:18.822407+02:00",
-      "next_run_at": "2026-11-05T09:00:00+01:00",
-      "last_run_at": "2026-11-04T09:00:40.263462+01:00",
+      "next_run_at": "2026-12-10T09:00:00+01:00",
+      "last_run_at": "2026-12-09T09:00:43.134944+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -302,9 +302,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T09:00:00+01:00",
-        "dispatched_at": "2026-11-04T09:00:02.539776+01:00",
-        "lateness_seconds": 2.5,
+        "scheduled_at": "2026-12-09T09:00:00+01:00",
+        "dispatched_at": "2026-12-09T09:00:18.300601+01:00",
+        "lateness_seconds": 18.3,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -329,15 +329,15 @@
       "schedule_display": "50 1 * * *",
       "repeat": {
         "times": null,
-        "completed": 82
+        "completed": 117
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-13T11:05:50.510672+02:00",
-      "next_run_at": "2026-11-05T01:50:00+01:00",
-      "last_run_at": "2026-11-04T01:50:52.508505+01:00",
+      "next_run_at": "2026-12-10T01:50:00+01:00",
+      "last_run_at": "2026-12-09T01:50:07.527114+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -352,9 +352,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T01:50:00+01:00",
-        "dispatched_at": "2026-11-04T01:50:52.108057+01:00",
-        "lateness_seconds": 52.1,
+        "scheduled_at": "2026-12-09T01:50:00+01:00",
+        "dispatched_at": "2026-12-09T01:50:07.107871+01:00",
+        "lateness_seconds": 7.1,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -434,20 +434,20 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 34
+        "completed": 69
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T14:03:04.059217+02:00",
-      "next_run_at": "2026-11-05T04:00:00+01:00",
-      "last_run_at": "2026-11-04T04:02:30.540267+01:00",
+      "next_run_at": "2026-12-10T04:00:00+01:00",
+      "last_run_at": "2026-12-09T04:01:30.456648+01:00",
       "last_status": "error",
-      "last_error": "Interrupted by shutdown before terminal completion.",
+      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-09 03:00: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 15,
+      "failure_streak": 50,
       "deliver": "origin",
       "origin": {
         "platform": "discord",
@@ -460,13 +460,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-04T04:00:00+01:00",
-        "dispatched_at": "2026-11-04T04:00:55.170862+01:00",
-        "lateness_seconds": 55.2,
+        "scheduled_at": "2026-12-09T04:00:00+01:00",
+        "dispatched_at": "2026-12-09T04:00:10.055780+01:00",
+        "lateness_seconds": 10.1,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-11-04T18:00:19.970731+01:00"
+  "updated_at": "2026-12-09T20:52:37.780187+01:00"
 }
