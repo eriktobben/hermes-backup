@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4377
+        "completed": 4378
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-10T04:58:50.781377+01:00",
-      "last_run_at": "2026-12-10T02:57:53.847718+01:00",
+      "next_run_at": "2026-12-10T05:59:52.104646+01:00",
+      "last_run_at": "2026-12-10T03:58:54.938065+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,13 +94,13 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-10T03:58:51.044391+01:00",
-        "by": "hetz-red-butterfly:1189:8b4df2dd6f1d445bb727230b5c222219"
+        "at": "2026-12-10T04:59:52.381823+01:00",
+        "by": "hetz-red-butterfly:1189:6b0b01425e684807ba5bd3db2c0ffc28"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T03:57:53.847718+01:00",
-        "dispatched_at": "2026-12-10T03:58:50.744514+01:00",
-        "lateness_seconds": 56.9,
+        "scheduled_at": "2026-12-10T04:58:54.938065+01:00",
+        "dispatched_at": "2026-12-10T04:59:52.064416+01:00",
+        "lateness_seconds": 57.1,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -437,20 +437,20 @@
       "schedule_display": "0 4 * * *",
       "repeat": {
         "times": null,
-        "completed": 69
+        "completed": 70
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T14:03:04.059217+02:00",
-      "next_run_at": "2026-12-10T04:00:00+01:00",
-      "last_run_at": "2026-12-09T04:01:30.456648+01:00",
+      "next_run_at": "2026-12-11T04:00:00+01:00",
+      "last_run_at": "2026-12-10T04:02:23.009660+01:00",
       "last_status": "error",
-      "last_error": "Script exited with code 1\nstdout:\nERROR 2026-12-09 03:00: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
+      "last_error": "Interrupted by shutdown before terminal completion.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 50,
+      "failure_streak": 51,
       "deliver": "origin",
       "origin": {
         "platform": "discord",
@@ -463,13 +463,13 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T04:00:00+01:00",
-        "dispatched_at": "2026-12-09T04:00:10.055780+01:00",
-        "lateness_seconds": 10.1,
+        "scheduled_at": "2026-12-10T04:00:00+01:00",
+        "dispatched_at": "2026-12-10T04:00:50.810661+01:00",
+        "lateness_seconds": 50.8,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-10T03:58:51.044602+01:00"
+  "updated_at": "2026-12-10T04:59:52.382065+01:00"
 }
