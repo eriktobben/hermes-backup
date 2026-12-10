@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4374
+        "completed": 4375
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-10T01:55:46.738727+01:00",
-      "last_run_at": "2026-12-09T23:54:49.466977+01:00",
+      "next_run_at": "2026-12-10T02:56:48.115962+01:00",
+      "last_run_at": "2026-12-10T00:55:50.919485+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,12 +94,12 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-10T00:55:47.220743+01:00",
-        "by": "hetz-red-butterfly:1189:dd0aa302577342f4b6ca3eb778e677fe"
+        "at": "2026-12-10T01:56:48.372393+01:00",
+        "by": "hetz-red-butterfly:1189:d4d07784c40140a9b7cb866971b3c701"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-10T00:54:49.466977+01:00",
-        "dispatched_at": "2026-12-10T00:55:46.691122+01:00",
+        "scheduled_at": "2026-12-10T01:55:50.919485+01:00",
+        "dispatched_at": "2026-12-10T01:56:48.077315+01:00",
         "lateness_seconds": 57.2,
         "kind": "on_time"
       },
@@ -332,15 +332,15 @@
       "schedule_display": "50 1 * * *",
       "repeat": {
         "times": null,
-        "completed": 117
+        "completed": 118
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-13T11:05:50.510672+02:00",
-      "next_run_at": "2026-12-10T01:50:00+01:00",
-      "last_run_at": "2026-12-09T01:50:07.527114+01:00",
+      "next_run_at": "2026-12-11T01:50:00+01:00",
+      "last_run_at": "2026-12-10T01:50:48.380068+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -355,9 +355,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T01:50:00+01:00",
-        "dispatched_at": "2026-12-09T01:50:07.107871+01:00",
-        "lateness_seconds": 7.1,
+        "scheduled_at": "2026-12-10T01:50:00+01:00",
+        "dispatched_at": "2026-12-10T01:50:47.926326+01:00",
+        "lateness_seconds": 47.9,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-10T00:55:47.220979+01:00"
+  "updated_at": "2026-12-10T01:56:48.372610+01:00"
 }
