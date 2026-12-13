@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4451
+        "completed": 4452
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-13T08:10:55.563439+01:00",
-      "last_run_at": "2026-12-13T06:09:58.233122+01:00",
+      "next_run_at": "2026-12-13T09:11:56.921552+01:00",
+      "last_run_at": "2026-12-13T07:10:59.300596+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,13 +94,13 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-13T07:10:55.855752+01:00",
-        "by": "hetz-red-butterfly:1189:ce8f893d4d9e446ab6ca0e91639ab5b7"
+        "at": "2026-12-13T08:11:57.155861+01:00",
+        "by": "hetz-red-butterfly:1189:dbc746d460b14698b6d84a7a7fae9f7d"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-13T07:09:58.233122+01:00",
-        "dispatched_at": "2026-12-13T07:10:55.538386+01:00",
-        "lateness_seconds": 57.3,
+        "scheduled_at": "2026-12-13T08:10:59.300596+01:00",
+        "dispatched_at": "2026-12-13T08:11:56.882225+01:00",
+        "lateness_seconds": 57.6,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -178,15 +178,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 161
+        "completed": 162
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-04T16:16:30.715663+02:00",
-      "next_run_at": "2026-12-13T08:00:00+01:00",
-      "last_run_at": "2026-12-12T08:00:43.154455+01:00",
+      "next_run_at": "2026-12-14T08:00:00+01:00",
+      "last_run_at": "2026-12-13T08:01:27.610808+01:00",
       "last_status": "error",
       "last_error": "RuntimeError: HTTP 400: Model mimo-v2.5 isn't included in OpenCode Go. See the models it includes at https://opencode.ai/console/go.",
       "last_delivery_error": null,
@@ -205,12 +205,12 @@
       "workdir": "/home/erik/Projects/ai-daily-briefing",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-12T08:00:00+01:00",
-        "dispatched_at": "2026-12-12T08:00:14.171984+01:00",
-        "lateness_seconds": 14.2,
+        "scheduled_at": "2026-12-13T08:00:00+01:00",
+        "dispatched_at": "2026-12-13T08:00:56.622018+01:00",
+        "lateness_seconds": 56.6,
         "kind": "on_time"
       },
-      "failure_streak": 44
+      "failure_streak": 45
     },
     {
       "id": "8b03d0881387",
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-13T07:10:55.856049+01:00"
+  "updated_at": "2026-12-13T08:11:57.156108+01:00"
 }
