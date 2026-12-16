@@ -1,0 +1,12 @@
+{
+  "archive": "skills.tar.gz",
+  "archive_bytes": 3206143,
+  "created_at": "2026-12-16T21:20:01.867406+00:00",
+  "cron_jobs": {
+    "backed_up": true,
+    "jobs_count": 9
+  },
+  "id": "2026-12-16T21-20-00Z",
+  "reason": "pre-curator-run",
+  "skill_files": 65
+}
