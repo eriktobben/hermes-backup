@@ -20,15 +20,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 199
+        "completed": 200
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T00:39:28.995231+00:00",
-      "next_run_at": "2026-12-17T09:00:00+01:00",
-      "last_run_at": "2026-12-16T09:01:51.725421+01:00",
+      "next_run_at": "2026-12-18T09:00:00+01:00",
+      "last_run_at": "2026-12-17T09:01:35.338740+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"/home/erik/.hermes/scripts/check-lyskorn.py\", line 5, in <module>\n    import whois\nModuleNotFoundError: No module named 'whois'",
       "last_delivery_error": null,
@@ -44,12 +44,12 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T09:00:00+01:00",
-        "dispatched_at": "2026-12-16T09:00:57.213505+01:00",
-        "lateness_seconds": 57.2,
+        "scheduled_at": "2026-12-17T09:00:00+01:00",
+        "dispatched_at": "2026-12-17T09:00:34.742990+01:00",
+        "lateness_seconds": 34.7,
         "kind": "on_time"
       },
-      "failure_streak": 98
+      "failure_streak": 99
     },
     {
       "id": "180cd90f598f",
@@ -71,15 +71,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4547
+        "completed": 4548
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-17T09:47:34.499956+01:00",
-      "last_run_at": "2026-12-17T07:46:37.007564+01:00",
+      "next_run_at": "2026-12-17T10:48:35.817161+01:00",
+      "last_run_at": "2026-12-17T08:47:38.323283+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -94,12 +94,12 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-17T08:47:34.814559+01:00",
-        "by": "hetz-red-butterfly:1189:6fbad6453e2e4640b42aadb8185f3be7"
+        "at": "2026-12-17T09:48:36.090221+01:00",
+        "by": "hetz-red-butterfly:1189:836a31e051094efea4b24e84f29421de"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-17T08:46:37.007564+01:00",
-        "dispatched_at": "2026-12-17T08:47:34.471407+01:00",
+        "scheduled_at": "2026-12-17T09:47:38.323283+01:00",
+        "dispatched_at": "2026-12-17T09:48:35.793675+01:00",
         "lateness_seconds": 57.5,
         "kind": "on_time"
       },
@@ -282,15 +282,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 126
+        "completed": 127
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-12T09:41:18.822407+02:00",
-      "next_run_at": "2026-12-17T09:00:00+01:00",
-      "last_run_at": "2026-12-16T09:01:53.270954+01:00",
+      "next_run_at": "2026-12-18T09:00:00+01:00",
+      "last_run_at": "2026-12-17T09:01:35.610879+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -305,9 +305,9 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-16T09:00:00+01:00",
-        "dispatched_at": "2026-12-16T09:00:57.213505+01:00",
-        "lateness_seconds": 57.2,
+        "scheduled_at": "2026-12-17T09:00:00+01:00",
+        "dispatched_at": "2026-12-17T09:00:34.742990+01:00",
+        "lateness_seconds": 34.7,
         "kind": "on_time"
       },
       "failure_streak": 0
@@ -471,5 +471,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-17T08:47:34.814814+01:00"
+  "updated_at": "2026-12-17T09:48:36.090441+01:00"
 }
