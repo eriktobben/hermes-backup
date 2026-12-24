@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:33:02.099395",
+  "updated_at": "2026-12-24T12:36:42.881763",
   "platforms": {
     "discord": [
       {
@@ -57,250 +57,28 @@
         "type": "channel"
       },
       {
-        "id": "1488819428568338492",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
         "id": "1488820747081093253",
         "name": "kimaki-nora",
         "guild": "Tobben MC",
         "type": "channel"
       },
       {
-        "id": "1490071103123488828",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
+        "id": "1585632941810393151:1585632941810393151",
+        "name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku... / topic 1585632941810393151",
+        "type": "thread",
+        "thread_id": "1585632941810393151"
       },
       {
-        "id": "1490319114085072949",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
+        "id": "1585630526306525316:1585630526306525316",
+        "name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku... / topic 1585630526306525316",
+        "type": "thread",
+        "thread_id": "1585630526306525316"
       },
       {
-        "id": "1490490848054612120",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1490820015199490109",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1491728127083151501",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1493580416135987342",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1500250374966218913",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1501192826027770048",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1501193824624705606",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1501945621618229270",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1503541508609937458",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1504522904023601187",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1504940952983175169",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1505369502022504478",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1505550121511813304",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1508168768528842877",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1513335942428233848",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1513534387780849694",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1515098441372532839",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1516083900344963176",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1516432524706971818",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1517444016348598334",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1524760580479783124",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1534140860864925698",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1536320892613689394",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1492850504894775307",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1539961866892349492",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1546981578389856267",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1550228652917006356",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1479641599700111533",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1479804333934510111",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1480845753961152632",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1479972072326303995",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1479996867101069604",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1480328006458282107",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1481057798962811112",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1482525623866888362",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1553779788081266789",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
-      },
-      {
-        "id": "1554652930060062751",
-        "name": "___hidden___",
-        "guild": "Tobben MC",
-        "type": "channel"
+        "id": "1542524015699173457",
+        "name": "Tobben MC / #ig-vaktlister",
+        "type": "group",
+        "thread_id": null
       },
       {
         "id": "1572768483194707988:1572768483194707988",

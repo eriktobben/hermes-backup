@@ -21,6 +21,8 @@
 - **Kveldsvakter**: Man/Wed/Fri 13:05–21:05 (8t), Tir/Thu 14:05–21:05 (7t)
 - **Lørdag**: 09:55–17:00 + 12:00–19:05 (2 vakter)
 
+> **Januar 2027 (siste kjente behov):** Kvadraturen stengt. Grunnbemanning man–fre 09:00–17:00 = Tobias (verksted) + Erik og Lars (butikk). Ekstravakter: man–fre 16:35–21:05 (4:30) og lørdag 09:55–17:00 + 12:00–19:05. Vakttidene endres mellom måneder — les alltid månedens bestilling, ikke gjenbruk disse uten å sjekke.
+
 **Faste dekninger:**
 - Lars: Tir/Thu 09:00–17:00
 - Erik: Man/Wed/Fri 09:00–17:00
@@ -76,6 +78,7 @@
 - **"Hjemme" i Guros liste betyr IKKE tilgjengelig** — det er en status (hjemme fra praksis), ikke et ja. Bare "kan jobbe" (ev. "fra kl. X") er tilgjengelighet; bekreftet av Tobias 11/2026.
 
 ### Mathias
+- **Sluttet** (før januar 2027) — ikke planlegg.
 - **Tilgjengelig**: Kun torsdag, fredag, lørdag
 - **Effektive slots (regn dette ut før planlegging)**: Sørland tor-kveld 14:05–21:05 + lørdager (begge) er de eneste praktiske vaktene. Sørland man/ons/fre-kveld er ulovlig (Erik 09:00–17:00 overlapper), Kvad tir/tor-grunnvakt er ulovlig (Erik 11:00–15:00 overlapper). Kvad man/ons/fre 11:00–15:00 er teknisk lovlig (kun Lars der) men har ikke vært brukt
 - **Må bekreftes** før endelig publisering

@@ -21,6 +21,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -45,12 +47,61 @@
       "chat_topic": null
     }
   },
+  "agent:main:discord:group:1542524015699173457:872777029244829706": {
+    "session_key": "agent:main:discord:group:1542524015699173457:872777029244829706",
+    "session_id": "20261224_120923_b8e48d3f",
+    "created_at": "2026-12-24T12:09:23.871473",
+    "updated_at": "2026-12-24T12:09:23.871473",
+    "display_name": "Tobben MC / #ig-vaktlister",
+    "platform": "discord",
+    "chat_type": "group",
+    "metadata": {},
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "total_tokens": 0,
+    "last_prompt_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "unknown",
+    "expiry_finalized": false,
+    "suspended": false,
+    "resume_pending": false,
+    "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
+    "last_resume_marked_at": null,
+    "active_turn_token": null,
+    "active_turn_started_at": null,
+    "is_fresh_reset": false,
+    "was_auto_reset": false,
+    "auto_reset_reason": null,
+    "reset_had_activity": false,
+    "prev_session_id": null,
+    "model_override": {
+      "model": "deepseek-v4.1-flash",
+      "provider": "opencode-go",
+      "base_url": "https://opencode.ai/zen/go/v1"
+    },
+    "origin": {
+      "platform": "discord",
+      "chat_id": "1542524015699173457",
+      "chat_name": "Tobben MC / #ig-vaktlister",
+      "chat_type": "group",
+      "user_id": "872777029244829706",
+      "user_name": "Tobben",
+      "thread_id": null,
+      "chat_topic": null,
+      "scope_id": "1479597162685006058",
+      "guild_id": "1479597162685006058"
+    }
+  },
   "agent:main:discord:thread:1553779092611014769:1553779092611014769": {
     "session_key": "agent:main:discord:thread:1553779092611014769:1553779092611014769",
     "session_id": "20260927_144325_df37aa05",
     "created_at": "2026-09-27T14:43:25.688182",
     "updated_at": "2026-09-27T14:46:16.181787",
-    "display_name": "Tobben MC / #general / Kan du opprette et nytt Kimaki prosjekt p\u00e5 git@github.com:pineconehq/pinecone...",
+    "display_name": "Tobben MC / #general / Kan du opprette et nytt Kimaki prosjekt på git@github.com:pineconehq/pinecone...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -66,6 +117,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -77,7 +130,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1553779092611014769",
-      "chat_name": "Tobben MC / #general / Kan du opprette et nytt Kimaki prosjekt p\u00e5 git@github.com:pineconehq/pinecone...",
+      "chat_name": "Tobben MC / #general / Kan du opprette et nytt Kimaki prosjekt på git@github.com:pineconehq/pinecone...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -88,7 +141,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1553779092611014769",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du opprette et nytt Kimaki prosjekt p\u00e5 git@github.com:pineconehq/pinecone..."
+      "auto_thread_initial_name": "Kan du opprette et nytt Kimaki prosjekt på git@github.com:pineconehq/pinecone..."
     }
   },
   "agent:main:discord:thread:1554117828771057805:1554117828771057805": {
@@ -96,7 +149,7 @@
     "session_id": "20260928_130926_f5415557",
     "created_at": "2026-09-28T13:09:26.223151",
     "updated_at": "2026-09-28T13:17:46.394746",
-    "display_name": "Tobben MC / #general / Kan du se p\u00e5 f\u00f8lgende session: \ud83c\udf33 Worktree: opencode/kimaki--er-dt-mlg--flytt-...",
+    "display_name": "Tobben MC / #general / Kan du se på følgende session: 🌳 Worktree: opencode/kimaki--er-dt-mlg--flytt-...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -112,6 +165,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -123,7 +178,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1554117828771057805",
-      "chat_name": "Tobben MC / #general / Kan du se p\u00e5 f\u00f8lgende session: \ud83c\udf33 Worktree: opencode/kimaki--er-dt-mlg--flytt-...",
+      "chat_name": "Tobben MC / #general / Kan du se på følgende session: 🌳 Worktree: opencode/kimaki--er-dt-mlg--flytt-...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -134,7 +189,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1554117828771057805",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du se p\u00e5 f\u00f8lgende session: \ud83c\udf33 Worktree: opencode/kimaki--er-dt-mlg--flytt-..."
+      "auto_thread_initial_name": "Kan du se på følgende session: 🌳 Worktree: opencode/kimaki--er-dt-mlg--flytt-..."
     }
   },
   "agent:main:discord:thread:1554571758634401883:1554571758634401883": {
@@ -142,7 +197,7 @@
     "session_id": "20260929_191312_d60752cf",
     "created_at": "2026-09-29T19:13:12.272588",
     "updated_at": "2026-09-29T22:34:39.071937",
-    "display_name": "Tobben MC / #general / Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med f\u00f8lgende i stedet...",
+    "display_name": "Tobben MC / #general / Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med følgende i stedet...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -158,6 +213,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -169,7 +226,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1554571758634401883",
-      "chat_name": "Tobben MC / #general / Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med f\u00f8lgende i stedet...",
+      "chat_name": "Tobben MC / #general / Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med følgende i stedet...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -180,7 +237,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1554571758634401883",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med f\u00f8lgende i stedet..."
+      "auto_thread_initial_name": "Kan du finne ut hvorfor OpenCode og/eller Kimaki svarer med følgende i stedet..."
     }
   },
   "agent:main:discord:thread:1554626492028428299:1554626492028428299": {
@@ -188,7 +245,7 @@
     "session_id": "20260929_225041_ee30b997",
     "created_at": "2026-09-29T22:50:41.169392",
     "updated_at": "2026-09-29T22:58:11.589372",
-    "display_name": "Tobben MC / #general / Opencode opererer med Git worktrees. S\u00e5 f\u00e5r jeg f\u00f8lgende melding: > Can't sym...",
+    "display_name": "Tobben MC / #general / Opencode opererer med Git worktrees. Så får jeg følgende melding: > Can't sym...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -204,6 +261,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -215,7 +274,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1554626492028428299",
-      "chat_name": "Tobben MC / #general / Opencode opererer med Git worktrees. S\u00e5 f\u00e5r jeg f\u00f8lgende melding: > Can't sym...",
+      "chat_name": "Tobben MC / #general / Opencode opererer med Git worktrees. Så får jeg følgende melding: > Can't sym...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -226,7 +285,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1554626492028428299",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Opencode opererer med Git worktrees. S\u00e5 f\u00e5r jeg f\u00f8lgende melding: > Can't sym..."
+      "auto_thread_initial_name": "Opencode opererer med Git worktrees. Så får jeg følgende melding: > Can't sym..."
     }
   },
   "agent:main:discord:thread:1554652728217837640:1554652728217837640": {
@@ -250,6 +309,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -280,7 +341,7 @@
     "session_id": "20260930_014219_416826ef",
     "created_at": "2026-09-30T01:42:19.338079",
     "updated_at": "2026-09-30T01:44:58.801221",
-    "display_name": "Tobben MC / #general / Jeg holder p\u00e5 \u00e5 lage en app som erstatter Discord og Kimaki for bruk med Open...",
+    "display_name": "Tobben MC / #general / Jeg holder på å lage en app som erstatter Discord og Kimaki for bruk med Open...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -296,6 +357,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -307,7 +370,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1554669684614234162",
-      "chat_name": "Tobben MC / #general / Jeg holder p\u00e5 \u00e5 lage en app som erstatter Discord og Kimaki for bruk med Open...",
+      "chat_name": "Tobben MC / #general / Jeg holder på å lage en app som erstatter Discord og Kimaki for bruk med Open...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -318,7 +381,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1554669684614234162",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Jeg holder p\u00e5 \u00e5 lage en app som erstatter Discord og Kimaki for bruk med Open..."
+      "auto_thread_initial_name": "Jeg holder på å lage en app som erstatter Discord og Kimaki for bruk med Open..."
     }
   },
   "agent:main:discord:thread:1554810776856956982:1554810776856956982": {
@@ -326,7 +389,7 @@
     "session_id": "20260930_110258_ff31aab0",
     "created_at": "2026-09-30T11:02:58.066251",
     "updated_at": "2026-09-30T22:21:36.559352",
-    "display_name": "Tobben MC / #general / N\u00e5 ser det ikke ut som jeg f\u00e5r svar fra OpenCode / Kimaki. Kan du sjekke?",
+    "display_name": "Tobben MC / #general / Nå ser det ikke ut som jeg får svar fra OpenCode / Kimaki. Kan du sjekke?",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -342,6 +405,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -353,7 +418,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1554810776856956982",
-      "chat_name": "Tobben MC / #general / N\u00e5 ser det ikke ut som jeg f\u00e5r svar fra OpenCode / Kimaki. Kan du sjekke?",
+      "chat_name": "Tobben MC / #general / Nå ser det ikke ut som jeg får svar fra OpenCode / Kimaki. Kan du sjekke?",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -364,7 +429,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1554810776856956982",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "N\u00e5 ser det ikke ut som jeg f\u00e5r svar fra OpenCode / Kimaki. Kan du sjekke?"
+      "auto_thread_initial_name": "Nå ser det ikke ut som jeg får svar fra OpenCode / Kimaki. Kan du sjekke?"
     }
   },
   "agent:main:discord:thread:1554884603498594466:1554884603498594466": {
@@ -388,6 +453,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -418,7 +485,7 @@
     "session_id": "20261005_030812_2fd7b085",
     "created_at": "2026-10-05T03:08:12.128286",
     "updated_at": "2026-10-05T09:25:51.395850",
-    "display_name": "Tobben MC / #general / Jeg bruker Codepulse.pro til \u00e5 kommunisere med OpenCode. Men etter en endring...",
+    "display_name": "Tobben MC / #general / Jeg bruker Codepulse.pro til å kommunisere med OpenCode. Men etter en endring...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -434,6 +501,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -450,7 +519,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1556503236519792691",
-      "chat_name": "Tobben MC / #general / Jeg bruker Codepulse.pro til \u00e5 kommunisere med OpenCode. Men etter en endring...",
+      "chat_name": "Tobben MC / #general / Jeg bruker Codepulse.pro til å kommunisere med OpenCode. Men etter en endring...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -461,7 +530,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1556503236519792691",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Jeg bruker Codepulse.pro til \u00e5 kommunisere med OpenCode. Men etter en endring..."
+      "auto_thread_initial_name": "Jeg bruker Codepulse.pro til å kommunisere med OpenCode. Men etter en endring..."
     }
   },
   "agent:main:discord:thread:1556600553839009843:1556600553839009843": {
@@ -469,7 +538,7 @@
     "session_id": "20261005_093454_7f5c98fe",
     "created_at": "2026-10-05T09:34:54.021008",
     "updated_at": "2026-10-05T13:40:23.348661",
-    "display_name": "Tobben MC / #general / Kan du finne ut hvorfor jeg ikke f\u00e5r svar fra OpenCode i session /home/erik/P...",
+    "display_name": "Tobben MC / #general / Kan du finne ut hvorfor jeg ikke får svar fra OpenCode i session /home/erik/P...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -485,6 +554,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -496,7 +567,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1556600553839009843",
-      "chat_name": "Tobben MC / #general / Kan du finne ut hvorfor jeg ikke f\u00e5r svar fra OpenCode i session /home/erik/P...",
+      "chat_name": "Tobben MC / #general / Kan du finne ut hvorfor jeg ikke får svar fra OpenCode i session /home/erik/P...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -507,7 +578,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1556600553839009843",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du finne ut hvorfor jeg ikke f\u00e5r svar fra OpenCode i session /home/erik/P..."
+      "auto_thread_initial_name": "Kan du finne ut hvorfor jeg ikke får svar fra OpenCode i session /home/erik/P..."
     }
   },
   "agent:main:discord:thread:1557368707808891011:1557368707808891011": {
@@ -515,7 +586,7 @@
     "session_id": "20261007_122716_4e551f2f",
     "created_at": "2026-10-07T12:27:16.137742",
     "updated_at": "2026-10-07T13:16:34.709295",
-    "display_name": "Tobben MC / #general / Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar s\u00e5 ...",
+    "display_name": "Tobben MC / #general / Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar så ...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -531,6 +602,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -542,7 +615,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1557368707808891011",
-      "chat_name": "Tobben MC / #general / Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar s\u00e5 ...",
+      "chat_name": "Tobben MC / #general / Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar så ...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -553,7 +626,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1557368707808891011",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar s\u00e5 ..."
+      "auto_thread_initial_name": "Jeg ser at serveren her bruker 123.3 GB / 149.9 GB. Hva er det som opptar så ..."
     }
   },
   "agent:main:discord:thread:1557525440879530096:1557525440879530096": {
@@ -577,6 +650,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -612,7 +687,7 @@
     "session_id": "20261012_074620_d380c76f",
     "created_at": "2026-10-12T07:46:20.976212",
     "updated_at": "2026-10-22T11:08:41.577812",
-    "display_name": "Tobben MC / #ig-vaktlister / P\u00e5 tide \u00e5 lage vaktplanen for november. Ingen endringer bortsett fra f\u00f8lgende...",
+    "display_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktplanen for november. Ingen endringer bortsett fra følgende...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -628,6 +703,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -644,7 +721,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1559109951392059473",
-      "chat_name": "Tobben MC / #ig-vaktlister / P\u00e5 tide \u00e5 lage vaktplanen for november. Ingen endringer bortsett fra f\u00f8lgende...",
+      "chat_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktplanen for november. Ingen endringer bortsett fra følgende...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -655,7 +732,7 @@
       "parent_chat_id": "1542524015699173457",
       "message_id": "1559109951392059473",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "P\u00e5 tide \u00e5 lage vaktplanen for november. Ingen endringer bortsett fra f\u00f8lgende..."
+      "auto_thread_initial_name": "På tide å lage vaktplanen for november. Ingen endringer bortsett fra følgende..."
     }
   },
   "agent:main:discord:thread:1559155106048643083:1559155106048643083": {
@@ -663,7 +740,7 @@
     "session_id": "20261012_104546_9cf7f520",
     "created_at": "2026-10-12T10:45:46.706274",
     "updated_at": "2026-10-12T10:51:59.364309",
-    "display_name": "Tobben MC / #general / Jeg ba om \u00e5 rydde opp i Kimaki-session i opencode.db via opencode serveren st...",
+    "display_name": "Tobben MC / #general / Jeg ba om å rydde opp i Kimaki-session i opencode.db via opencode serveren st...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -679,6 +756,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -690,7 +769,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1559155106048643083",
-      "chat_name": "Tobben MC / #general / Jeg ba om \u00e5 rydde opp i Kimaki-session i opencode.db via opencode serveren st...",
+      "chat_name": "Tobben MC / #general / Jeg ba om å rydde opp i Kimaki-session i opencode.db via opencode serveren st...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -701,7 +780,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1559155106048643083",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Jeg ba om \u00e5 rydde opp i Kimaki-session i opencode.db via opencode serveren st..."
+      "auto_thread_initial_name": "Jeg ba om å rydde opp i Kimaki-session i opencode.db via opencode serveren st..."
     }
   },
   "agent:main:discord:thread:1560387815517192203:1560387815517192203": {
@@ -709,7 +788,7 @@
     "session_id": "20261015_202409_9e589c95",
     "created_at": "2026-10-15T20:24:09.597551",
     "updated_at": "2026-10-15T20:25:30.019075",
-    "display_name": "Tobben MC / #general / Jeg er p\u00e5 jakt etter noen aksjer som kan gi st\u00f8rre mulig avkastning over de n...",
+    "display_name": "Tobben MC / #general / Jeg er på jakt etter noen aksjer som kan gi større mulig avkastning over de n...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -725,6 +804,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -736,7 +817,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1560387815517192203",
-      "chat_name": "Tobben MC / #general / Jeg er p\u00e5 jakt etter noen aksjer som kan gi st\u00f8rre mulig avkastning over de n...",
+      "chat_name": "Tobben MC / #general / Jeg er på jakt etter noen aksjer som kan gi større mulig avkastning over de n...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -747,7 +828,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1560387815517192203",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Jeg er p\u00e5 jakt etter noen aksjer som kan gi st\u00f8rre mulig avkastning over de n..."
+      "auto_thread_initial_name": "Jeg er på jakt etter noen aksjer som kan gi større mulig avkastning over de n..."
     }
   },
   "agent:main:discord:thread:1562784717760106527:1562784717760106527": {
@@ -755,7 +836,7 @@
     "session_id": "20261022_110833_3b147d44",
     "created_at": "2026-10-22T11:08:33.565792",
     "updated_at": "2026-11-10T09:47:28.037402",
-    "display_name": "Tobben MC / #general / Kan du finne noen gode kniver jeg kan kj\u00f8pe samples av p\u00e5 Alibaba.com? \u00d8nsker...",
+    "display_name": "Tobben MC / #general / Kan du finne noen gode kniver jeg kan kjøpe samples av på Alibaba.com? Ønsker...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -771,6 +852,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -782,7 +865,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1562784717760106527",
-      "chat_name": "Tobben MC / #general / Kan du finne noen gode kniver jeg kan kj\u00f8pe samples av p\u00e5 Alibaba.com? \u00d8nsker...",
+      "chat_name": "Tobben MC / #general / Kan du finne noen gode kniver jeg kan kjøpe samples av på Alibaba.com? Ønsker...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -793,7 +876,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1562784717760106527",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du finne noen gode kniver jeg kan kj\u00f8pe samples av p\u00e5 Alibaba.com? \u00d8nsker..."
+      "auto_thread_initial_name": "Kan du finne noen gode kniver jeg kan kjøpe samples av på Alibaba.com? Ønsker..."
     }
   },
   "agent:main:discord:thread:1562804615051874475:1562804615051874475": {
@@ -801,7 +884,7 @@
     "session_id": "20261022_122737_35131b37",
     "created_at": "2026-10-22T12:27:37.791553",
     "updated_at": "2026-10-22T13:07:00.209121",
-    "display_name": "Tobben MC / #general / Kan du sette opp app.puggo.no i AWS SES? Trenger ogs\u00e5 en API-n\u00f8kkel som kan b...",
+    "display_name": "Tobben MC / #general / Kan du sette opp app.puggo.no i AWS SES? Trenger også en API-nøkkel som kan b...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -817,6 +900,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -828,7 +913,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1562804615051874475",
-      "chat_name": "Tobben MC / #general / Kan du sette opp app.puggo.no i AWS SES? Trenger ogs\u00e5 en API-n\u00f8kkel som kan b...",
+      "chat_name": "Tobben MC / #general / Kan du sette opp app.puggo.no i AWS SES? Trenger også en API-nøkkel som kan b...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -839,7 +924,7 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1562804615051874475",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du sette opp app.puggo.no i AWS SES? Trenger ogs\u00e5 en API-n\u00f8kkel som kan b..."
+      "auto_thread_initial_name": "Kan du sette opp app.puggo.no i AWS SES? Trenger også en API-nøkkel som kan b..."
     }
   },
   "agent:main:discord:thread:1564642948149416057:1564642948149416057": {
@@ -847,7 +932,7 @@
     "session_id": "20261027_141230_4a44b0f1",
     "created_at": "2026-10-27T14:12:30.446740",
     "updated_at": "2026-10-27T14:20:17.952333",
-    "display_name": "Tobben MC / #ig-vaktlister / Kan du sjekke om noen er tilgjengelige til \u00e5 ta en vakt 09-17 p\u00e5 senteret 28....",
+    "display_name": "Tobben MC / #ig-vaktlister / Kan du sjekke om noen er tilgjengelige til å ta en vakt 09-17 på senteret 28....",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -863,6 +948,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -874,7 +961,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1564642948149416057",
-      "chat_name": "Tobben MC / #ig-vaktlister / Kan du sjekke om noen er tilgjengelige til \u00e5 ta en vakt 09-17 p\u00e5 senteret 28....",
+      "chat_name": "Tobben MC / #ig-vaktlister / Kan du sjekke om noen er tilgjengelige til å ta en vakt 09-17 på senteret 28....",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -885,7 +972,7 @@
       "parent_chat_id": "1542524015699173457",
       "message_id": "1564642948149416057",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du sjekke om noen er tilgjengelige til \u00e5 ta en vakt 09-17 p\u00e5 senteret 28...."
+      "auto_thread_initial_name": "Kan du sjekke om noen er tilgjengelige til å ta en vakt 09-17 på senteret 28...."
     }
   },
   "agent:main:discord:thread:1571847290333958196:1571847290333958196": {
@@ -909,6 +996,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -960,6 +1049,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -1006,6 +1097,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -1041,7 +1134,7 @@
     "session_id": "20261119_002030_88c9098d",
     "created_at": "2026-11-19T00:20:30.640038",
     "updated_at": "2026-11-19T00:38:09.173766",
-    "display_name": "Tobben MC / #general / Kan du g\u00e5 gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_...",
+    "display_name": "Tobben MC / #general / Kan du gå gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_...",
     "platform": "discord",
     "chat_type": "thread",
     "metadata": {},
@@ -1057,6 +1150,8 @@
     "suspended": false,
     "resume_pending": false,
     "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
     "last_resume_marked_at": null,
     "active_turn_token": null,
     "active_turn_started_at": null,
@@ -1073,7 +1168,7 @@
     "origin": {
       "platform": "discord",
       "chat_id": "1572768483194707988",
-      "chat_name": "Tobben MC / #general / Kan du g\u00e5 gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_...",
+      "chat_name": "Tobben MC / #general / Kan du gå gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_...",
       "chat_type": "thread",
       "user_id": "872777029244829706",
       "user_name": "Tobben",
@@ -1084,7 +1179,108 @@
       "parent_chat_id": "1499181433200312381",
       "message_id": "1572768483194707988",
       "auto_thread_created": true,
-      "auto_thread_initial_name": "Kan du g\u00e5 gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_..."
+      "auto_thread_initial_name": "Kan du gå gjennom oppgaven her? Vurder det opp mot kravene i Semesteroppgave_..."
+    }
+  },
+  "agent:main:discord:thread:1585630526306525316:1585630526306525316": {
+    "session_key": "agent:main:discord:thread:1585630526306525316:1585630526306525316",
+    "session_id": "20261224_120938_51bf078d",
+    "created_at": "2026-12-24T12:09:38.697062",
+    "updated_at": "2026-12-24T12:10:09.530387",
+    "display_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku...",
+    "platform": "discord",
+    "chat_type": "thread",
+    "metadata": {},
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "total_tokens": 0,
+    "last_prompt_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "unknown",
+    "expiry_finalized": false,
+    "suspended": false,
+    "resume_pending": false,
+    "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
+    "last_resume_marked_at": null,
+    "active_turn_token": null,
+    "active_turn_started_at": null,
+    "is_fresh_reset": false,
+    "was_auto_reset": false,
+    "auto_reset_reason": null,
+    "reset_had_activity": false,
+    "prev_session_id": null,
+    "model_override": {
+      "model": "deepseek-v4.1-flash",
+      "provider": "opencode-go",
+      "base_url": "https://opencode.ai/zen/go/v1"
+    },
+    "origin": {
+      "platform": "discord",
+      "chat_id": "1585630526306525316",
+      "chat_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku...",
+      "chat_type": "thread",
+      "user_id": "872777029244829706",
+      "user_name": "Tobben",
+      "thread_id": "1585630526306525316",
+      "chat_topic": null,
+      "scope_id": "1479597162685006058",
+      "guild_id": "1479597162685006058",
+      "parent_chat_id": "1542524015699173457",
+      "message_id": "1585630526306525316",
+      "auto_thread_created": true,
+      "auto_thread_initial_name": "På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku..."
+    }
+  },
+  "agent:main:discord:thread:1585632941810393151:1585632941810393151": {
+    "session_key": "agent:main:discord:thread:1585632941810393151:1585632941810393151",
+    "session_id": "20261224_121915_96e5ad02",
+    "created_at": "2026-12-24T12:19:15.121725",
+    "updated_at": "2026-12-24T12:19:15.121725",
+    "display_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku...",
+    "platform": "discord",
+    "chat_type": "thread",
+    "metadata": {},
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "total_tokens": 0,
+    "last_prompt_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "cost_status": "unknown",
+    "expiry_finalized": false,
+    "suspended": false,
+    "resume_pending": false,
+    "resume_reason": null,
+    "yolo": false,
+    "yolo_toggle": null,
+    "last_resume_marked_at": null,
+    "active_turn_token": null,
+    "active_turn_started_at": null,
+    "is_fresh_reset": false,
+    "was_auto_reset": false,
+    "auto_reset_reason": null,
+    "reset_had_activity": false,
+    "prev_session_id": null,
+    "origin": {
+      "platform": "discord",
+      "chat_id": "1585632941810393151",
+      "chat_name": "Tobben MC / #ig-vaktlister / På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku...",
+      "chat_type": "thread",
+      "user_id": "872777029244829706",
+      "user_name": "Tobben",
+      "thread_id": "1585632941810393151",
+      "chat_topic": null,
+      "scope_id": "1479597162685006058",
+      "guild_id": "1479597162685006058",
+      "parent_chat_id": "1542524015699173457",
+      "message_id": "1585632941810393151",
+      "auto_thread_created": true,
+      "auto_thread_initial_name": "På tide å lage vaktlisten for januar. Kvadraturen er stengt ned, og det er ku..."
     }
   }
 }
