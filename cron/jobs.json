@@ -76,15 +76,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4755
+        "completed": 4756
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-26T05:15:39.141430+01:00",
-      "last_run_at": "2026-12-26T03:14:44.854354+01:00",
+      "next_run_at": "2026-12-26T06:16:39.142905+01:00",
+      "last_run_at": "2026-12-26T04:15:44.750973+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,14 +99,14 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-26T04:15:41.231793+01:00",
-        "by": "hetz-red-butterfly:2789263:4d4335f8de604e93a4faa2c1d6987ec5",
-        "adopted_by": "hetz-red-butterfly:3272538"
+        "at": "2026-12-26T05:16:41.237617+01:00",
+        "by": "hetz-red-butterfly:2789263:aee3164d9eae4d8d998552dc3e2b804e",
+        "adopted_by": "hetz-red-butterfly:3284836"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T04:14:44.854354+01:00",
-        "dispatched_at": "2026-12-26T04:15:39.100713+01:00",
-        "lateness_seconds": 54.2,
+        "scheduled_at": "2026-12-26T05:15:44.750973+01:00",
+        "dispatched_at": "2026-12-26T05:16:39.097195+01:00",
+        "lateness_seconds": 54.3,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -244,15 +244,15 @@
       "schedule_display": "0 5 * * *",
       "repeat": {
         "times": null,
-        "completed": 168
+        "completed": 169
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-09T11:45:38.111899+02:00",
-      "next_run_at": "2026-12-26T05:00:00+01:00",
-      "last_run_at": "2026-12-25T05:00:43.616649+01:00",
+      "next_run_at": "2026-12-27T05:00:00+01:00",
+      "last_run_at": "2026-12-26T05:00:42.674810+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstdout:\n❌ Ingen opencode serve-prosess funnet. Sjekker om Kimaki kan starte en...",
       "last_delivery_error": null,
@@ -267,15 +267,15 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-25T05:00:00+01:00",
-        "dispatched_at": "2026-12-25T05:00:39.098309+01:00",
+        "scheduled_at": "2026-12-26T05:00:00+01:00",
+        "dispatched_at": "2026-12-26T05:00:39.106805+01:00",
         "lateness_seconds": 39.1,
         "kind": "on_time"
       },
-      "failure_streak": 66,
+      "failure_streak": 67,
       "last_run_silent": false,
       "last_failure": {
-        "at": "2026-12-25T05:00:43.616649+01:00",
+        "at": "2026-12-26T05:00:42.674810+01:00",
         "detail": "Script exited with code 1\nstdout:\n❌ Ingen opencode serve-prosess funnet. Sjekker om Kimaki kan starte en..."
       }
     },
@@ -499,5 +499,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-26T04:15:41.232066+01:00"
+  "updated_at": "2026-12-26T05:16:41.237856+01:00"
 }
