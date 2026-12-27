@@ -20,15 +20,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 209
+        "completed": 210
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-03T00:39:28.995231+00:00",
-      "next_run_at": "2026-12-27T09:00:00+01:00",
-      "last_run_at": "2026-12-26T09:00:42.551853+01:00",
+      "next_run_at": "2026-12-28T09:00:00+01:00",
+      "last_run_at": "2026-12-27T09:00:42.703563+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/scripts/check-lyskorn.py\", line 5, in <module>\n    import whois\nModuleNotFoundError: No module named 'whois'",
       "last_delivery_error": null,
@@ -44,15 +44,15 @@
       "profile": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T09:00:00+01:00",
-        "dispatched_at": "2026-12-26T09:00:39.095894+01:00",
+        "scheduled_at": "2026-12-27T09:00:00+01:00",
+        "dispatched_at": "2026-12-27T09:00:39.098778+01:00",
         "lateness_seconds": 39.1,
         "kind": "on_time"
       },
-      "failure_streak": 108,
+      "failure_streak": 109,
       "last_run_silent": false,
       "last_failure": {
-        "at": "2026-12-26T09:00:42.551853+01:00",
+        "at": "2026-12-27T09:00:42.703563+01:00",
         "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/scripts/check-lyskorn.py\", line 5, in <module>\n    import whois\nModuleNotFoundError: No module named 'whois'"
       }
     },
@@ -76,15 +76,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4783
+        "completed": 4784
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-27T09:43:39.134288+01:00",
-      "last_run_at": "2026-12-27T07:42:44.767668+01:00",
+      "next_run_at": "2026-12-27T10:44:39.131938+01:00",
+      "last_run_at": "2026-12-27T08:43:44.879211+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,14 +99,14 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-27T08:43:41.219352+01:00",
-        "by": "hetz-red-butterfly:2789263:e2aaa1b1d4ea4549861662b6c40fbf6d",
-        "adopted_by": "hetz-red-butterfly:3620225"
+        "at": "2026-12-27T09:44:41.040999+01:00",
+        "by": "hetz-red-butterfly:2789263:aa99033b66ef4e109ec3fe4295ce3ea1",
+        "adopted_by": "hetz-red-butterfly:3632563"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-27T08:42:44.767668+01:00",
-        "dispatched_at": "2026-12-27T08:43:39.097392+01:00",
-        "lateness_seconds": 54.3,
+        "scheduled_at": "2026-12-27T09:43:44.879211+01:00",
+        "dispatched_at": "2026-12-27T09:44:39.098576+01:00",
+        "lateness_seconds": 54.2,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -299,15 +299,15 @@
       "schedule_display": "0 9 * * *",
       "repeat": {
         "times": null,
-        "completed": 136
+        "completed": 137
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-12T09:41:18.822407+02:00",
-      "next_run_at": "2026-12-27T09:00:00+01:00",
-      "last_run_at": "2026-12-26T09:00:42.787640+01:00",
+      "next_run_at": "2026-12-28T09:00:00+01:00",
+      "last_run_at": "2026-12-27T09:00:42.570986+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 61, in <module>\n    main()\n    ~~~~^^\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 37, in main\n    html = fetch()\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 13, in fetch\n    with urllib.request.urlopen(req, timeout=15) as resp:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 493, in open\n    response = meth(req, response)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 602, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 531, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests",
       "last_delivery_error": null,
@@ -322,15 +322,15 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-26T09:00:00+01:00",
-        "dispatched_at": "2026-12-26T09:00:39.095894+01:00",
+        "scheduled_at": "2026-12-27T09:00:00+01:00",
+        "dispatched_at": "2026-12-27T09:00:39.098778+01:00",
         "lateness_seconds": 39.1,
         "kind": "on_time"
       },
-      "failure_streak": 3,
+      "failure_streak": 4,
       "last_run_silent": false,
       "last_failure": {
-        "at": "2026-12-26T09:00:42.787640+01:00",
+        "at": "2026-12-27T09:00:42.570986+01:00",
         "detail": "Script exited with code 1\nstderr:\nTraceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n    exec(code, main.__dict__)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 61, in <module>\n    main()\n    ~~~~^^\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 37, in main\n    html = fetch()\n  File \"/home/erik/.hermes/scripts/check-begood-sale.py\", line 13, in fetch\n    with urllib.request.urlopen(req, timeout=15) as resp:\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open(url, data, timeout)\n           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 493, in open\n    response = meth(req, response)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 602, in http_response\n    response = self.parent.error(\n        'http', request, response, code, msg, hdrs)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 531, in error\n    return self._call_chain(*args)\n           ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 464, in _call_chain\n    result = func(*args)\n  File \"/home/erik/.hermes/tools/python-3.14.9+20261021-linux-x64/lib/python3.14/urllib/request.py\", line 611, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 429: Too Many Requests"
       }
     },
@@ -499,5 +499,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-27T08:43:41.219527+01:00"
+  "updated_at": "2026-12-27T09:44:41.041193+01:00"
 }
