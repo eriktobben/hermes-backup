@@ -1,7 +1,7 @@
 {
   "catalog_name": "google",
   "repo": "https://github.com/NousResearch/hermes-official-plugins",
-  "sha": "035163ebd1e1163f5ae3bb9a4510781372ace7ca",
+  "sha": "1b6b4148f3c6d11617caa9bca7b5ad634cba7df6",
   "tier": "official",
-  "installed_at": "2026-12-24T12:17:25Z"
+  "installed_at": "2026-12-28T12:18:45Z"
 }
