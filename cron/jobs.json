@@ -76,15 +76,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4834
+        "completed": 4835
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2026-12-29T13:34:39.147774+01:00",
-      "last_run_at": "2026-12-29T11:33:45.106674+01:00",
+      "next_run_at": "2026-12-29T14:35:39.143636+01:00",
+      "last_run_at": "2026-12-29T12:34:44.840449+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,14 +99,14 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2026-12-29T12:34:41.168265+01:00",
-        "by": "hetz-red-butterfly:2789263:9860c1ddb424498095ab8c7b0f283c28",
-        "adopted_by": "hetz-red-butterfly:65357"
+        "at": "2026-12-29T13:35:41.289171+01:00",
+        "by": "hetz-red-butterfly:2789263:9d903cbd50f046158953c7818e241172",
+        "adopted_by": "hetz-red-butterfly:77979"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-29T12:33:45.106674+01:00",
-        "dispatched_at": "2026-12-29T12:34:39.097615+01:00",
-        "lateness_seconds": 54.0,
+        "scheduled_at": "2026-12-29T13:34:44.840449+01:00",
+        "dispatched_at": "2026-12-29T13:35:39.098163+01:00",
+        "lateness_seconds": 54.3,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -499,5 +499,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-29T12:34:41.168448+01:00"
+  "updated_at": "2026-12-29T13:35:41.289351+01:00"
 }
