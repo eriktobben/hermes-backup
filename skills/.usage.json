@@ -1,6 +1,6 @@
 {
   "academic-assignment-review": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:32.173372+00:00",
     "created_at": "2026-11-19T00:25:38.480929+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-11-19T00:25:54.151795+00:00",
@@ -10,12 +10,12 @@
     "patch_count": 4,
     "patch_generation": 4,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
   "academic-literature-search": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:32.471097+00:00",
     "created_at": "2026-11-17T22:10:01.818999+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-11-17T22:10:01.947097+00:00",
@@ -25,7 +25,7 @@
     "patch_count": 1,
     "patch_generation": 1,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 0,
     "view_count": 0
   },
@@ -151,7 +151,7 @@
     "view_count": 19
   },
   "aws-ses-email-setup": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:32.750567+00:00",
     "created_at": "2026-09-08T09:44:29.697061+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-10-22T12:42:49.887025+00:00",
@@ -161,7 +161,7 @@
     "patch_count": 10,
     "patch_generation": 10,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 12,
     "view_count": 12
   },
@@ -303,7 +303,7 @@
     "view_count": 1
   },
   "codepulse-development": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:33.002978+00:00",
     "created_at": "2026-10-05T03:58:42.563093+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-10-07T23:02:15.115800+00:00",
@@ -313,12 +313,12 @@
     "patch_count": 16,
     "patch_generation": 16,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 17,
     "view_count": 17
   },
   "codepulse-relay-pipeline": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:33.236062+00:00",
     "created_at": "2026-10-05T03:50:26.398161+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-10-07T23:02:15.013370+00:00",
@@ -328,7 +328,7 @@
     "patch_count": 27,
     "patch_generation": 27,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 12,
     "view_count": 12
   },
@@ -791,7 +791,7 @@
     "view_count": 1
   },
   "grounded-citations": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:33.468307+00:00",
     "created_at": "2026-09-09T13:06:27.281324+00:00",
     "created_by": null,
     "last_patched_at": null,
@@ -801,7 +801,7 @@
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 1,
     "view_count": 1
   },
@@ -834,7 +834,7 @@
     "view_count": 14
   },
   "hermes-agent": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:33.681760+00:00",
     "created_at": "2026-06-03T07:43:46.748014+00:00",
     "created_by": null,
     "last_patched_at": "2026-06-10T10:15:37.754105+00:00",
@@ -844,7 +844,7 @@
     "patch_count": 1,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 27,
     "view_count": 27
   },
@@ -862,7 +862,7 @@
     "view_count": 2
   },
   "hermes-troubleshooting": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:33.910751+00:00",
     "created_at": "2026-06-25T01:53:14.136891+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-07-09T09:43:49.973113+00:00",
@@ -872,7 +872,7 @@
     "patch_count": 5,
     "patch_generation": 0,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 17,
     "view_count": 17
   },
@@ -1179,6 +1179,22 @@
     "patch_generation": 0,
     "pinned": false,
     "state": "archived",
+    "use_count": 0,
+    "view_count": 0
+  },
+  "microsoft-office": {
+    "archived_at": null,
+    "created_at": "2026-12-30T22:25:34.004101+00:00",
+    "created_by": null,
+    "first_seen_at": "2026-12-30T22:25:34.004111+00:00",
+    "last_patched_at": null,
+    "last_reused_patch_generation": 0,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "patch_generation": 0,
+    "pinned": false,
+    "state": "active",
     "use_count": 0,
     "view_count": 0
   },
@@ -1598,7 +1614,7 @@
     "view_count": 0
   },
   "server-diagnostics": {
-    "archived_at": null,
+    "archived_at": "2026-12-30T22:25:34.151182+00:00",
     "created_at": "2026-09-22T16:17:29.664464+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-09-22T16:50:16.149084+00:00",
@@ -1608,7 +1624,7 @@
     "patch_count": 2,
     "patch_generation": 2,
     "pinned": false,
-    "state": "stale",
+    "state": "archived",
     "use_count": 4,
     "view_count": 4
   },
@@ -1636,7 +1652,7 @@
     "patch_count": 28,
     "patch_generation": 25,
     "pinned": false,
-    "state": "stale",
+    "state": "active",
     "use_count": 17,
     "view_count": 17
   },
