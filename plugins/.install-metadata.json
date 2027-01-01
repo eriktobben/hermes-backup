@@ -38,25 +38,25 @@
   "qqbot": {
     "catalog": {
       "name": "qqbot",
-      "pin": "ca1a339bf4b4c3df89b87bfcfe39fd1798254306",
+      "pin": "6458a439b842cb6242598b7bb80586befee4875d",
       "repo": "https://github.com/NousResearch/hermes-official-plugins",
-      "sha": "ca1a339bf4b4c3df89b87bfcfe39fd1798254306",
+      "sha": "6458a439b842cb6242598b7bb80586befee4875d",
       "tier": "official"
     },
     "pinned": true,
-    "revision": "ca1a339bf4b4c3df89b87bfcfe39fd1798254306",
+    "revision": "6458a439b842cb6242598b7bb80586befee4875d",
     "source": "https://github.com/NousResearch/hermes-official-plugins#qqbot"
   },
   "weixin": {
     "catalog": {
       "name": "weixin",
-      "pin": "4a7abc778fede0b4b7fe74c08969bb131dc47b93",
+      "pin": "6458a439b842cb6242598b7bb80586befee4875d",
       "repo": "https://github.com/NousResearch/hermes-official-plugins",
-      "sha": "4a7abc778fede0b4b7fe74c08969bb131dc47b93",
+      "sha": "6458a439b842cb6242598b7bb80586befee4875d",
       "tier": "official"
     },
     "pinned": true,
-    "revision": "4a7abc778fede0b4b7fe74c08969bb131dc47b93",
+    "revision": "6458a439b842cb6242598b7bb80586befee4875d",
     "source": "https://github.com/NousResearch/hermes-official-plugins#weixin"
   }
 }
