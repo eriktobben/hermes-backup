@@ -76,15 +76,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4919
+        "completed": 4920
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2027-01-02T03:59:39.140157+01:00",
-      "last_run_at": "2027-01-02T01:58:45.711854+01:00",
+      "next_run_at": "2027-01-02T05:00:39.142437+01:00",
+      "last_run_at": "2027-01-02T02:59:46.123551+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,14 +99,14 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2027-01-02T02:59:41.851966+01:00",
-        "by": "hetz-red-butterfly:2789263:c162f8fbec3c450e9f7a5bf7659c4ded",
-        "adopted_by": "hetz-red-butterfly:1211954"
+        "at": "2027-01-02T04:00:41.522522+01:00",
+        "by": "hetz-red-butterfly:2789263:01e58178cf604c599c0151346500a445",
+        "adopted_by": "hetz-red-butterfly:1224848"
       },
       "last_dispatch": {
-        "scheduled_at": "2027-01-02T02:58:45.711854+01:00",
-        "dispatched_at": "2027-01-02T02:59:39.099957+01:00",
-        "lateness_seconds": 53.4,
+        "scheduled_at": "2027-01-02T03:59:46.123551+01:00",
+        "dispatched_at": "2027-01-02T04:00:39.099762+01:00",
+        "lateness_seconds": 53.0,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -467,7 +467,7 @@
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-30T14:03:04.059217+02:00",
-      "next_run_at": "2027-01-02T04:00:00+01:00",
+      "next_run_at": "2027-01-03T04:00:00+01:00",
       "last_run_at": "2027-01-01T04:01:25.442751+01:00",
       "last_status": "error",
       "last_error": "Script exited with code 1\nstdout:\nERROR 2027-01-01 03:01: ingen opencode serve etter restart (var 0MB før). Sjekk 'pm2 logs kimaki' og 'systemctl --user status pm2'.",
@@ -486,12 +486,16 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2027-01-01T04:00:00+01:00",
-        "dispatched_at": "2027-01-01T04:00:39.096333+01:00",
+        "scheduled_at": "2027-01-02T04:00:00+01:00",
+        "dispatched_at": "2027-01-02T04:00:39.099762+01:00",
         "lateness_seconds": 39.1,
         "kind": "on_time"
       },
-      "fire_claim": null,
+      "fire_claim": {
+        "at": "2027-01-02T04:00:41.411026+01:00",
+        "by": "hetz-red-butterfly:2789263:89b8dfb819a64471a634dd2167e805ac",
+        "adopted_by": "hetz-red-butterfly:1224847"
+      },
       "last_run_silent": false,
       "last_failure": {
         "at": "2027-01-01T04:01:25.442751+01:00",
@@ -499,5 +503,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T02:59:41.852157+01:00"
+  "updated_at": "2027-01-02T04:00:41.523094+01:00"
 }
