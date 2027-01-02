@@ -76,15 +76,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 4923
+        "completed": 4924
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-06-08T00:02:03.246008+02:00",
-      "next_run_at": "2027-01-02T08:03:39.121406+01:00",
-      "last_run_at": "2027-01-02T06:02:45.269648+01:00",
+      "next_run_at": "2027-01-02T09:04:39.134114+01:00",
+      "last_run_at": "2027-01-02T07:03:45.222891+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -99,14 +99,14 @@
       "workdir": null,
       "profile": null,
       "fire_claim": {
-        "at": "2027-01-02T07:03:41.489509+01:00",
-        "by": "hetz-red-butterfly:2789263:a8f459e56bd147c4947c7913724a2de1",
-        "adopted_by": "hetz-red-butterfly:1262882"
+        "at": "2027-01-02T08:04:41.200519+01:00",
+        "by": "hetz-red-butterfly:2789263:902fe52cf2ad41798de112f08529d969",
+        "adopted_by": "hetz-red-butterfly:1276153"
       },
       "last_dispatch": {
-        "scheduled_at": "2027-01-02T07:02:45.269648+01:00",
-        "dispatched_at": "2027-01-02T07:03:39.097164+01:00",
-        "lateness_seconds": 53.8,
+        "scheduled_at": "2027-01-02T08:03:45.222891+01:00",
+        "dispatched_at": "2027-01-02T08:04:39.097884+01:00",
+        "lateness_seconds": 53.9,
         "kind": "on_time"
       },
       "failure_streak": 0,
@@ -186,15 +186,15 @@
       "schedule_display": "0 8 * * *",
       "repeat": {
         "times": null,
-        "completed": 181
+        "completed": 182
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-04T16:16:30.715663+02:00",
-      "next_run_at": "2027-01-02T08:00:00+01:00",
-      "last_run_at": "2027-01-01T08:04:07.412315+01:00",
+      "next_run_at": "2027-01-03T08:00:00+01:00",
+      "last_run_at": "2027-01-02T08:03:57.877564+01:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -213,15 +213,15 @@
       "workdir": "/home/erik/Projects/ai-daily-briefing",
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2027-01-01T08:00:00+01:00",
-        "dispatched_at": "2027-01-01T08:00:39.096993+01:00",
+        "scheduled_at": "2027-01-02T08:00:00+01:00",
+        "dispatched_at": "2027-01-02T08:00:39.097882+01:00",
         "lateness_seconds": 39.1,
         "kind": "on_time"
       },
       "failure_streak": 0,
       "last_run_silent": false,
       "canonical_completions": [
-        "99b2305f99504558bc0d924da82daa34"
+        "c090a77f3ade44b78356ddf1f01a3ef3"
       ]
     },
     {
@@ -499,5 +499,5 @@
       }
     }
   ],
-  "updated_at": "2027-01-02T07:03:41.490197+01:00"
+  "updated_at": "2027-01-02T08:04:41.200699+01:00"
 }
